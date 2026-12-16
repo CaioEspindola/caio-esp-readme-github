@@ -19,7 +19,7 @@ Minhas ferramentas principais para construir sites e sistemas web:
 - **Ferramentas:** Git, Docker, Vercel.
 
 ## 💻 Trabalho Atual
-- 🎯 Atualmente, estou desenvolvendo um sistema **CRM** interno para o escritório de representação comercial **PVE Representações**.
+- 🎯 Atualmente, estou desenvolvendo um sistema **CRM** interno para o escritório de representação comercial.
 
 ---
 
